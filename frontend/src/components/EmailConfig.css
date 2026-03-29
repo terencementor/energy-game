@@ -1,0 +1,311 @@
+.email-config {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.email-config.loading {
+  color: #a0a0a0;
+  padding: 2rem;
+}
+
+.email-config-header h2 {
+  color: #667eea;
+  font-size: 1.5rem;
+  margin-bottom: 0.4rem;
+}
+
+.email-config-header p {
+  color: #a0a0a0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* ── Status card ─────────────────────────────────────────────────────────── */
+
+.status-card {
+  background: rgba(50, 50, 80, 0.6);
+  border: 1px solid rgba(102, 126, 234, 0.3);
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.status-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.status-label {
+  color: #a0a0a0;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  min-width: 160px;
+}
+
+.status-value {
+  color: #e0e0e0;
+  font-size: 0.9rem;
+}
+
+.status-on   { color: #68d391; }
+.status-off  { color: #fc8181; }
+.status-warn { color: #f6ad55; }
+
+.btn-edit {
+  align-self: flex-start;
+  margin-top: 0.5rem;
+  padding: 0.45rem 1rem;
+  background: transparent;
+  border: 1px solid rgba(102, 126, 234, 0.4);
+  border-radius: 6px;
+  color: #667eea;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-edit:hover {
+  background: rgba(102, 126, 234, 0.1);
+}
+
+/* ── Form ────────────────────────────────────────────────────────────────── */
+
+.config-form {
+  background: rgba(50, 50, 80, 0.6);
+  border: 1px solid rgba(102, 126, 234, 0.3);
+  border-radius: 8px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.config-form h3 {
+  color: #667eea;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.form-hint {
+  color: #a0a0a0;
+  font-size: 0.85rem;
+}
+
+.form-hint a {
+  color: #667eea;
+}
+
+.form-hint code {
+  background: rgba(102, 126, 234, 0.15);
+  padding: 0.1rem 0.35rem;
+  border-radius: 3px;
+  font-size: 0.82rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 0.75rem 1rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.form-field label {
+  font-size: 0.75rem;
+  color: #a0a0a0;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.form-field input {
+  background: rgba(20, 20, 40, 0.8);
+  border: 1px solid rgba(102, 126, 234, 0.25);
+  border-radius: 4px;
+  color: #e0e0e0;
+  padding: 0.45rem 0.6rem;
+  font-size: 0.88rem;
+  width: 100%;
+}
+
+.form-field input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.form-toggles {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.toggle-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  font-size: 0.88rem;
+  color: #c0c0e0;
+}
+
+.toggle-label input[type='checkbox'] {
+  accent-color: #667eea;
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.btn-save {
+  padding: 0.6rem 1.4rem;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: bold;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-save:hover:not(:disabled) {
+  transform: scale(1.04);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.btn-save:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ── Manual send ─────────────────────────────────────────────────────────── */
+
+.manual-send {
+  background: rgba(50, 50, 80, 0.6);
+  border: 1px solid rgba(102, 126, 234, 0.3);
+  border-radius: 8px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.manual-send h3 {
+  color: #667eea;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.manual-send p {
+  color: #a0a0a0;
+  font-size: 0.88rem;
+  margin: 0;
+}
+
+.send-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  align-items: flex-end;
+}
+
+.send-options .form-field {
+  min-width: 200px;
+}
+
+.btn-send {
+  align-self: flex-start;
+  padding: 0.6rem 1.4rem;
+  background: linear-gradient(135deg, #38a169, #276749);
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: bold;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-send:hover:not(:disabled) {
+  transform: scale(1.04);
+  box-shadow: 0 4px 12px rgba(56, 161, 105, 0.4);
+}
+
+.btn-send:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.send-result {
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  font-size: 0.88rem;
+}
+
+.send-ok {
+  background: rgba(56, 161, 105, 0.15);
+  border: 1px solid rgba(56, 161, 105, 0.4);
+  color: #68d391;
+}
+
+.send-ok a {
+  color: #667eea;
+}
+
+.send-ok code {
+  background: rgba(56, 161, 105, 0.2);
+  padding: 0.1rem 0.3rem;
+  border-radius: 3px;
+}
+
+.send-err {
+  background: rgba(229, 62, 62, 0.15);
+  border: 1px solid rgba(229, 62, 62, 0.4);
+  color: #fc8181;
+}
+
+/* ── Info box ─────────────────────────────────────────────────────────────── */
+
+.info-box {
+  background: rgba(102, 126, 234, 0.08);
+  border: 1px solid rgba(102, 126, 234, 0.2);
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+}
+
+.info-box h4 {
+  color: #667eea;
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+}
+
+.info-box ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.info-box li {
+  color: #a0a0c0;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.info-box strong {
+  color: #e0e0e0;
+}
